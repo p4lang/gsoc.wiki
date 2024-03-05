@@ -1,3 +1,3 @@
 - 2024
-  - [Ideas List](2024-ideas-list.md)
-  - [Contributor Guidance](2024-contributor-guidance.md)
+  - [Ideas List](2024-ideas-list)
+  - [Contributor Guidance](2024-contributor-guidance)
