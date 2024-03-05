@@ -2,7 +2,7 @@
 
 ## Contact
 
-If you are interested in any project listed below, please follow the instructions in our [Contributor Guidance](TODO) to contact us.
+If you are interested in any project listed below, please follow the instructions in our [Contributor Guidance](2024-contributor-guidance) to contact us.
 
 ## Potential mentors
 
