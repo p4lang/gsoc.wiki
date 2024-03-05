@@ -1,3 +1,3 @@
-- 2024
+- [P4 GSoC 2024](2o24)
   - [Ideas List](2024-ideas-list)
   - [Contributor Guidance](2024-contributor-guidance)
