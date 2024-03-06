@@ -49,6 +49,7 @@
       - What do you expect to get out of this GSoC program?
   - **Qualification Task**
     - The qualification task is to make a pull request in https://github.com/p4lang/tutorials.
+      - Please read [this guide](https://developers.google.com/blockly/guides/contribute/get-started/write_a_good_pr) on how to write a good pull request first.
       - You can identify any issue or place of improvement to work on by yourself.
       - Or you can ask us to assign you one. If you want this, please send an email to Bili.
       - The pull request doesn’t have to be merged for the qualification task to be considered complete. But if you can manage to get it merged, that’s a bonus point for your application.
