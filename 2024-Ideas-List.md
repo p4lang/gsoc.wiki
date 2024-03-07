@@ -9,11 +9,11 @@ If you are interested in any project listed below, please follow the instruction
 1. Ali Kheradmand (Google, kheradmand@google.com)
 1. Bili Dong (Google, bilid@google.com)
 1. Davide Scano (d.scano89@gmail.com)
+1. Debobroto (Robin) Das (Cornelis Networks, drobin@kent.edu)
 1. Fabian Ruffy (NYU & Google, fruffy@nyu.edu)
 1. Hari Thantry (Google, thantry@google.com)
 1. Jonathan Dilorenzo (Google, dilo@google.com)
 1. Radostin Stoyanov (University of Oxford, radostin.stoyanov@eng.ox.ac.uk)
-1. Debobroto (Robin) Das (Cornelis Networks, drobin@kent.edu)
 1. Swati Goswami (UBC, sggoswam@cs.ubc.ca)
 1. Victor Rios (Google, verios@google.com)
 
@@ -34,7 +34,7 @@ If you are interested in any project listed below, please follow the instruction
 
 #### Basic info
 
-- Primary mentor: Hari Thantry
+- Primary mentor: Davide Scano
 - Backup mentors: Bili Dong, Fabian Ruffy
 - Skills required: Git
 - Skills preferred: technical documentation tooling, technical writing
