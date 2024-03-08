@@ -24,8 +24,8 @@ If you are interested in any project listed below, please follow the instruction
   - Medium: Some knowledge/skills are assumed, roughly at the CS undergraduate level.
   - Hard: Deeper and more specialized knowledge/skills are assumed.
 - Project sizes in hours, and their rough correspondence to weeks:
-  - ~90 hour: ~3 weeks
-  - ~175 hour: ~6 weeks
+  - ~90 hour: ~8 weeks
+  - ~175 hour: ~12 weeks
   - ~350 hour: ~12 weeks
 
 ---
