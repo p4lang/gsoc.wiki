@@ -28,7 +28,7 @@
 - Please follow this
   [guide](https://google.github.io/gsocguides/student/writing-a-proposal)
   and use these examples ([1](https://google.github.io/gsocguides/student/proposal-example-1) &
-  [2](https://google.github.io/gsocguides/student/proposal-example-1)) as reference.
+  [2](https://google.github.io/gsocguides/student/proposal-example-2)) as reference.
 - The proposal structure is up to you to decide, but make sure it contains the following elements as mentioned in the guide, with a few additional notes:
   - **Name and Contact Information**
     - Please also include your GitHub username.
