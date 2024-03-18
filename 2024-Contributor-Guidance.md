@@ -48,11 +48,16 @@
       - What makes you a good candidate to work on this project?
       - What do you expect to get out of this GSoC program?
   - **Qualification Task**
-    - The qualification task is to make a pull request in https://github.com/p4lang/tutorials.
-      - Please read [this guide](https://developers.google.com/blockly/guides/contribute/get-started/write_a_good_pr) on how to write a good pull request first.
-      - You can identify any issue or place of improvement to work on by yourself.
-      - Or you can ask us to assign you one. If you want this, please send an email to Bili.
-      - The pull request doesn’t have to be merged for the qualification task to be considered complete. But if you can manage to get it merged, that’s a bonus point for your application.
+    - The qualification task is to make a pull request in one of the following repos:
+      - https://github.com/p4lang/tutorials
+      - https://github.com/p4lang/p4c
+        - Only choose this one if your interested project is related to p4c.
+    - Please read [this guide](https://developers.google.com/blockly/guides/contribute/get-started/write_a_good_pr) on how to write a good pull request first.
+    - You can identify any issue or place of improvement to work on by yourself.
+    - Or check out the following labels for beginner-friendly issues:
+      - https://github.com/p4lang/tutorials/labels/help%20wanted
+      - https://github.com/p4lang/p4c/labels/good-first-issue
+    - The pull request doesn’t have to be merged for the qualification task to be considered complete. But if you can manage to get it merged, that’s a bonus point for your application.
     - Please attach the link to your pull request.
 
 ## P4 onboarding
