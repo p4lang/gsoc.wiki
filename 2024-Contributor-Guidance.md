@@ -19,7 +19,7 @@
   - For proposal writing, check out the template below.
 - **May 1 (18:00 UTC)**
   - Accepted GSoC contributor projects will be announced.
-- In your **first email to project mentors**, please attach a **draft proposal** (see the template below).
+- In your **first email to project mentors**, ~~please attach a **draft proposal** (see the template below)~~ please mention that you have already submitted a proposal (could be a draft to be further improved on) through the GSoC website.
   - You don’t need to wait until finishing the qualification task before sending the first email. That part is only required for your formal application.
   - Questions are welcomed. Don't be afraid to ask.
 
