@@ -77,12 +77,13 @@ Resultant Binary: `p4c-bm2-pna`
 - The [pna-demo-L2-one-table.p4](https://github.com/p4lang/pna/blob/main/examples/pna-demo-L2-one-table.p4) program from `p4lang/pna` repository is used to test the new PNA NIC target.
 
 - Compile `pna-demo-L2-one-table.p4` using `p4c-bm2-pna` binary.
-  - `p4c-bm2-pna pna-demo-L2-one-table.p4 -o pna-demo-L2-one-table.json`
+  - `p4c-bm2-pna pna-demo-L2-one-table.p4 -o pna
+  - demo-L2-one-table.json`
 
 - To start the `pna_nic` target:
 
 <p align="center">
-  <img alt="pna_nic target demo" src="assets/pna_nic.gif" width="500">
+  <img alt="pna_nic target demo" src=https://github.com/user-attachments/assets/9863a521-5fef-458e-8b99-7f98fdaf68f6 width="500">
 </p>
 
 - start the `pna_nic_CLI` and populate the `L2_fwd` table mentioned in the P4 program using the below example (or your own) data:
@@ -91,17 +92,17 @@ Resultant Binary: `p4c-bm2-pna`
   - `table_add L2_fwd L2_send_to_port 52:04:da:9b:15:59 => 2`
 
 <p align="center">
-  <img alt="PNA NIC CLI" src="assets/pna_nic_CLI.png" width="500">
+  <img alt="PNA NIC CLI" src="https://github.com/user-attachments/assets/b8f47115-e442-4a02-8cb3-e528304f54c2" width="500">
 </p>
 
 - Send the Packets from one interface and listen on another interface. Example:
 
 <p align="center">
-  <img alt="Sending packet from one veth0" src="assets/scapy-send-packet.png" width="500">
+  <img alt="Sending packet from one veth0" src="https://github.com/user-attachments/assets/a2eea2e8-4183-49c4-8432-0a5d789f5877" width="500">
 </p>
 
 <p align="center">
-  <img alt="Listening on veth3" src="assets/tcpdump_veth3.png" width="500">
+  <img alt="Listening on veth3" src="https://github.com/user-attachments/assets/aeda618d-290e-4074-bebb-d1659c790b0f" width="500">
 </p>
 
 ## Future Work
