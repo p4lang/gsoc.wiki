@@ -1,1 +1,1 @@
-Welcome to the gsoc wiki!
+This wiki page summarizes all projects carried out under the [The P4 Language Consortium](https://p4.org/)'s participation in [Google Summer of Code](https://summerofcode.withgoogle.com/) (GSoC). Here you can find the final reports for each completed P4 GSoC project.
