@@ -26,10 +26,12 @@
 
 As the P4 use cases on the NIC side increase, so does the need for a P4 simulator that supports [Portable NIC Architecture (PNA)](https://p4.org/p4-spec/docs/PNA-v0.7.html). Currently, the BMv2 simulator only supports the v1model and [Portable Switch Architecture (PSA)](https://p4.org/p4-spec/docs/PSA-v1.2.html) specifications. This project aims to integrate a minimal core subset of the PNA into the BMv2 and the P4C. The PNA Architecture Block Diagram is shown in below:
 
+
 <p align="center">
-  <img alt="PNA Block Diagram" src="assets/pna-block-diagram.png" width="700">
+  <img alt="PNA Block Diagram"  src="https://github.com/user-attachments/assets/05982d98-d29f-4122-bc7c-fca82d555e5d" width="700">
 </p>
 
+***
 
 ## Goals
 - Create a new target in BMv2 supporting the core subset of PNA
